@@ -223,3 +223,72 @@ header nav ul li.butn a:hover {
     width: 100%;
     margin-bottom: 30px;
 }
+
+/* Секция с информации */
+
+.features {
+    background: url(/img/bg.png) no-repeat center center fixed;
+    background-size: cover;
+    padding: 80px 0;
+
+}
+
+.features .text h3, 
+.features .text p {
+    margin-bottom: 30px;
+    text-align: center;
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.features .text h3 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.features .info { 
+    display: flex; 
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.features .info .block {
+    text-align: center;
+    width: 20%;
+    margin: 30px 2%;
+}
+
+.features .info .block p {
+    padding: 30px 0;
+}
+
+/* Секция с проектами */
+
+.projects {
+    padding: 100px 0;
+}
+
+.projects h3,
+.projects p {
+    margin-bottom: 30px;
+    text-align: center;
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.projects h3 {
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.projects p {
+    margin-bottom: 60px;
+}
+
+.projects .scrins {
+    display: flex;
+    justify-content: space-around;
+    margin: 50px 0;
+}
