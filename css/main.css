@@ -9,6 +9,7 @@ body {
     font-family: "Poppins", sans-serif;
     font-weight: 400;
     color: #fff;
+    font-size: 16px;
 }
 
 a {
@@ -48,6 +49,8 @@ header nav ul {
     list-style: none;
     display: flex;
     justify-content: space-between;
+    position: relative;
+    z-index: 2;
 }
 
 header nav ul li {
@@ -85,4 +88,55 @@ header nav ul li.butn a {
 
 header nav ul li.butn a:hover {
     background: #6f3a00;
+}
+
+.hero {
+    padding-bottom: 100px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero--info {
+    width: 530px;
+    padding-top: 70px;
+}
+
+.hero--info h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #E87D0E;
+}
+
+.hero--info h1 {
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.hero--info p {
+    font-weight: 500;
+    line-height: 170%;
+    margin: 20px 0;
+}
+
+.hero--info .butn {
+    background: linear-gradient(90deg,rgba(250, 131, 5, 1) 0%, rgba(251, 158, 60, 1) 100%);
+    
+    font-size: 18px;
+    color: #fff;
+    padding: 15px 30px;
+    border: 0;
+    border-radius: 50px;
+    
+    transition: all 400ms ease;
+}
+
+.hero--info .butn:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.hero img {
+    position: absolute;
+    top: -150px;
+    right: 0;
 }
